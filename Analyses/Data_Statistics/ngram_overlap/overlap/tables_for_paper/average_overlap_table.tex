@@ -1,0 +1,21 @@
+\begin{table}[h]
+\caption{Average Overlap Results for All Data}
+\label{tab:average_overlap}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l|l|ccc|ccc|ccc|ccc}
+\toprule
+Dataset & Text Part & \multicolumn{3}{c|}{Rouge-1 (content words)} & \multicolumn{3}{c|}{Rouge-1} & \multicolumn{3}{c|}{Rouge-2} & \multicolumn{3}{c}{Rouge-L}  \\
+\midrule
+& & P & R & $F_1$ & P & R & $F_1$ & P & R & $F_1$ & P & R & $F_1$  \\
+\midrule
+\multirow{3}{*}{OneStop} & Paragraph & 0.376 & 0.040 & 0.071 & 0.463 & 0.059 & 0.104 & 0.127 & 0.012 & 0.022 & 0.421 & 0.053 & 0.094  \\
+ & CS & 0.285 & 0.097 & 0.137 & 0.338 & 0.126 & 0.176 & 0.100 & 0.033 & 0.048 & 0.291 & 0.108 & 0.151  \\
+ & out of CS & 0.153 & 0.024 & 0.040 & 0.283 & 0.050 & 0.084 & 0.034 & 0.005 & 0.008 & 0.259 & 0.046 & 0.076  \\
+\midrule
+\multirow{3}{*}{SQuAD} & Paragraph & 0.488 & 0.052 & 0.091 & 0.527 & 0.071 & 0.122 & 0.208 & 0.021 & 0.037 & 0.480 & 0.064 & 0.111  \\
+ & Answer & 0.028 & 0.052 & 0.032 & 0.033 & 0.074 & 0.040 & 0.004 & 0.007 & 0.004 & 0.030 & 0.070 & 0.037  \\
+ & out of Answer & 0.485 & 0.052 & 0.091 & 0.525 & 0.071 & 0.122 & 0.206 & 0.021 & 0.037 & 0.479 & 0.064 & 0.110  \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

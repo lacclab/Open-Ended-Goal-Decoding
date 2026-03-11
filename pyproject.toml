@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cognitive_state_decoding"
+version = "0.1.1"
+authors = [{ name = "Omer Shubi", email = "omer.shubi@gmail.com" }, 
+{name = "Yoav Meiri"}, {name = "Cfir Avraham Hadar"}]
+description = "Code to predict the cognitive state of a person based on their eye movements"
+readme = "README.md"
+requires-python = ">=3.12"
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+
+[project.urls]
+Homepage = "https://github.com/lacclab/Cognitive-State-Decoding"
+repository = "https://github.com/lacclab/Cognitive-State-Decoding"
+"Bug Tracker" = "https://github.com/lacclab/Cognitive-State-Decoding/issues"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.ruff]
+extend-include = ["*.ipynb"]
